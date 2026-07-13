@@ -1,7 +1,4 @@
 """Unit tests for the Teams alert payload builder."""
-import sys, os
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "dags"))
-
 from alerts import build_dq_alert
 
 STATS = {
