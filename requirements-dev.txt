@@ -1,0 +1,5 @@
+-r model_service/requirements.txt
+-r webapp/requirements.txt
+
+pytest
+flake8

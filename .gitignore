@@ -28,3 +28,7 @@ gx/*
 .DS_Store
 .idea/
 .vscode/
+
+
+# Local database used for testing
+local.db
