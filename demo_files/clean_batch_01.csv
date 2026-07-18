@@ -1,0 +1,11 @@
+OverallQual,GrLivArea,GarageCars,GarageArea,TotalBsmtSF,FullBath,YearBuilt,TotRmsAbvGrd,LotArea,WoodDeckSF,Neighborhood,MSZoning,HouseStyle,CentralAir,KitchenQual
+5,1040,2,576,1040,1,1996,6,12464,168,CollgCr,RL,1Story,Y,Gd
+6,1845,2,462,1055,2,1992,8,11218,635,SawyerW,RL,2Story,Y,Gd
+6,1456,2,429,728,2,2006,8,15578,0,Gilbert,RL,2Story,Y,TA
+5,1276,1,350,1276,1,1958,5,9571,0,Edwards,RL,1Story,Y,TA
+5,894,2,600,894,1,1972,6,7200,215,CollgCr,RL,1Story,Y,TA
+8,1734,3,928,1734,2,2007,7,12085,0,NridgHt,RL,1Story,Y,Ex
+6,1141,2,484,1141,1,2005,6,13072,0,SawyerW,RL,1Story,Y,TA
+6,932,1,306,932,1,1950,4,8280,0,NAmes,RL,1Story,Y,Gd
+5,1920,2,400,928,2,1948,10,11345,0,NAmes,RL,2Story,Y,TA
+4,845,2,360,845,1,1982,4,7599,0,Mitchel,RL,1Story,Y,TA
