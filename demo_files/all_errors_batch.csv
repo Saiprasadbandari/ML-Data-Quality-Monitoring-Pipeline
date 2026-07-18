@@ -1,0 +1,12 @@
+OverallQual,GrLivArea,GarageCars,GarageArea,TotalBsmtSF,FullBath,YearBuilt,TotRmsAbvGrd,LotArea,WoodDeckSF,Neighborhood,MSZoning,HouseStyle,CentralAir,KitchenQual
+9999999,,2,not_a_number,832,2,2099,-98,10140,0,NWAmes,RL,2Story,XYZ_INVALID,TA
+-99,9999999,2,not_a_number,1567,2,2099,5,9819,,Mitchel,RL,XYZ_INVALID,Y,Gd
+-99,2132,2,612,1496,1,2099,5,9999999,349,SawyerW,RL,1.5Fin,XYZ_INVALID,Gd
+8,1989,2,586,not_a_number,-100,2099,,11367,199,CollgCr,XYZ_INVALID,2Story,Y,Gd
+6,,2,520,-100,2,2099,6,not_a_number,138,SawyerW,RL,XYZ_INVALID,Y,Gd
+9999999,1800,2,,1800,2,2099,7,not_a_number,-100,CollgCr,RL,1Story,XYZ_INVALID,Ex
+6,1176,9999999,624,698,1,2099,4,not_a_number,210,BrkSide,RM,XYZ_INVALID,Y,TA
+6,1322,9999999,440,855,2,2099,-98,2308,260,NPkVill,RL,2Story,Y,XYZ_INVALID
+8,1629,3,,9999999,2,2099,9,1200,not_a_number,Timber,RL,1Story,Y,XYZ_INVALID
+9999999,1688,2,not_a_number,616,2,2099,8,1200,403,ClearCr,RL,2Story,Y,XYZ_INVALID
+6,1176,9999999,624,698,1,2099,4,not_a_number,210,BrkSide,RM,XYZ_INVALID,Y,TA
